@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>Backmatter</title>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+</head>
+<body>
+    <h2 id="future">FUTURE CHALLENGES &amp; OPPORTUNITIES</h2>
+    <p>The future of architecture is not about predicting what buildings will look like; it is about understanding what problems they will need to solve. The buildings we design today will stand for fifty to a hundred years.</p>
+
+    <h2>ACKNOWLEDGMENTS</h2>
+    <p>This book would not have been possible without the support of many people. I would like to thank my editors, mentors, and colleagues who provided invaluable feedback throughout the writing process.</p>
+
+    <h2>ABOUT THE AUTHOR</h2>
+    <p>Your Name is an architect and writer with a passion for exploring the intersection of design theory and built form. Website: yourwebsite.com/.</p>
+
+    <h2>THANK YOU FOR READING</h2>
+    <p>If you enjoyed this book, I would be incredibly grateful if you could leave an honest review on the platform where you purchased it.</p>
+</body>
+</html>

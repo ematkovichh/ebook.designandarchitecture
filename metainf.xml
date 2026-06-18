@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>Core Content</title>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+</head>
+<body>
+    <h2 id="ch1">THE ROLE OF DESIGN</h2>
+    <p>Design is the foundation of architecture - it shapes how built environments are experienced, perceived, and inhabited. Architecture is not decoration applied to structure. Design thinking must be embedded from the earliest conceptual stage, informing every decision from site orientation to material selection.</p>
+
+    <h2 id="ch2">CORE PRINCIPLES</h2>
+    <p>Balance refers to the visual and structural equilibrium of a composition. In architecture, symmetrical balance creates formal order, while asymmetrical balance achieves dynamic harmony through the careful distribution of mass, void, and material weight. Proportion and scale govern the relationship between architectural elements and human dimensions.</p>
+    <p>Rhythm and Repetition: Recurring structural elements—columns, windows, bays—establish visual rhythm that guides movement and perception.</p>
+    
+    <h2 id="ch3">KEY CONCEPTS</h2>
+    <p>"Form follows function" coined by Louis Sullivan asserts that a building's shape should emerge from its intended purpose. This principle challenges arbitrary ornamentation and demands that every design decision serve a clear functional rationale. Materiality is where architecture becomes tangible. You can theorize about space and form endlessly, but eventually someone touches a wall.</p>
+
+    <h2 id="ch4">ARCHITECTURAL STYLES</h2>
+    <p>Minimalism is not about having less. It is about having only what is necessary and making that necessity visible. Brutalism asserts honesty through exposed concrete and bold, unapologetic massing. Organic architecture is the hardest to do well because nature does not repeat itself and neither can you.</p>
+
+    <h2 id="ch5">INNOVATIONS &amp; TRENDS</h2>
+    <p>The real innovation in architecture is not formal, it is processual. How we design matters more than what we design. Biophilic design integrates natural elements—light, greenery, water, and organic forms—into built environments to enhance human well-being and ecological connection.</p>
+
+    <h2 id="ch7">THE ARCHITECTURAL DESIGN PROCESS</h2>
+    <p>The design process is not linear. It is recursive. You sketch, you test, you discover the sketch was wrong, you sketch again. Phase 1 Conceptualization: Generating initial ideas, sketches, and site research to establish the project vision and goals. Phase 2 Schematic Design: Translating concepts into preliminary drawings, spatial layouts, and early structural considerations. Phase 3 Design Development: Refining forms, materials, systems, and technical details into a coherent, buildable proposal.</p>
+
+    <h2 id="ch8">CASE STUDY</h2>
+    <p>The Sydney Opera House, designed by Jørn Utzon, stands as one of architecture's most studied achievements. Completed in 1973, its shell-like roof structures redefined what was structurally and aesthetically possible, merging bold geometry with civic purpose on a prominent harbor site.</p>
+</body>
+</html>

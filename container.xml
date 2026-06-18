@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <title>Design in Architecture</title>
+    <link rel="stylesheet" type="text/css" href="style.css" />
+</head>
+<body>
+    <h1 class="center">DESIGN IN ARCHITECTURE</h1>
+    <h3 class="center">Principles and Approaches</h3>
+    
+    <p class="center">This book is an attempt to think clearly about what architecture actually does when it works. Not what it says about itself. Not the press releases. The logic underneath. Written for people who build things and want to understand why some of those things last.</p>
+    
+    <div style="margin-top: 3em;">
+        <h2>COPYRIGHT</h2>
+        <p>Copyright © 2005 Your Name. All Rights Reserved. No part of this publication may be reproduced, distributed, or transmitted in any form or by any means, including photocopying, recording, or other electronic or mechanical methods, without the prior written permission of the publisher.</p>
+        <p>Edition 2015</p>
+    </div>
+
+    <div class="dedication">
+        <h2>DEDICATION</h2>
+        <p>To everyone who sees the world through the lens of space, light, and form.</p>
+    </div>
+</body>
+</html>
